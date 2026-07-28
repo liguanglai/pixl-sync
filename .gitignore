@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 绝不提交：密钥与 amiibo 数据
+key_retail.bin
+key_retail_*.bin
+*.bin
+backup*/
+device_root/
+
+# 固件包（去 upstream releases 下载）
+*.zip
+*.hex
+
+# macOS
+.DS_Store
